@@ -28,7 +28,7 @@ Almost fifty original pals walk along your Dock, perch on your minimised windows
 - **Seven mini-games**: Fetch, Hide & Seek, Treat Catch, Copy Me, Bubble Pop, Pet Race and Snowball Fight.
 - **They grow up with you.** New pals start as babies and grow up over ten days, learn tricks with practice, make friends with each other, and fill a daily diary with cute moments you can share.
 - **Right-click a pal** for a round menu: Feed, Play, Pet, Trick, Sleep, Wardrobe, Hide and Pet Home. It always opens above the Dock, and works with the arrow keys.
-- **Never in the way.** Clicks go straight through. Pals move aside if they're in your way, never sit on window buttons, hide during screen sharing, presentations, video calls and fullscreen apps, and **Shy mode** sends them to the corner.
+- **Never in the way.** Clicks go straight through. Can't see a pal? **Bring all pets back** is in the menu bar. Pals move aside if they're in your way, never sit on window buttons, hide during screen sharing, presentations, video calls and fullscreen apps, and **Shy mode** sends them to the corner.
 - **Better breaks.** Friendly reminders to stretch, rest your eyes, drink water and wrap up. Your pal leads short guided stretches, a 20-20-20 eye break or a breathing exercise, and **Study with me** keeps you company through a focus session.
 - **Little extras (all optional):** weather outfits, good-luck wishes before exams, dancing to Music or Spotify, celebrations on your birthday and special days for your region.
 - **Shortcuts and Spotlight**: feed your pets, call a pal, start a break, hide them all, Study with me and Shy mode.
@@ -45,7 +45,7 @@ Almost fifty original pals walk along your Dock, perch on your minimised windows
 3. The first time, **right-click PocketPals and choose Open**, then click **Open** again. Pocket Pals isn't notarized by Apple, so macOS asks once.
 
 ## Updates
-Pocket Pals checks for updates once a day and tells you when a new version is ready (or choose **Check for Updates…** from the menu bar). Change this in **Pet Home › Settings › Advanced › Updates**. Your pals, items and diary come with you to every new version.
+Pocket Pals checks for updates once a day. When a new version is ready, **Pet Home › Settings › Updates** shows what's new and an **Update Now** button: one click downloads it, checks its signature, installs it and reopens Pocket Pals with your pals just as they were (or choose **Check for Updates…** from the menu bar). You can also turn on automatic downloads there. Your pals, items and diary come with you to every new version.
 
 ## Privacy
 - Pocket Pals looks at **window positions and sizes** only so pals can stand on them. It never reads window contents, takes no screenshots and needs no Screen Recording permission.
